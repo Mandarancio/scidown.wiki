@@ -1,0 +1,34 @@
+# YAML Header
+
+*SciDown* support a `YAML` header to configure the parsing and as well to add information about the document such as the title, the authors and more. 
+
+The available keywords are the following:
+
+| Keyword | Function |
+|:--------|:---------|
+|`title`  |Title of the document| 
+|`authors`|Author or authors of the document|
+|`affiliation`|Authors affiliation| 
+|`keywords`|Keywords of the document|
+|`style`|css to use|
+|`numbering`|enable or disable the sections numbering (`true` or `false`).|
+
+## Example
+
+```markdown
+---
+title: Title
+authors: Name Lastname
+affiliation: Institute
+keywords: word1, word2, word3
+style: scidown_report.css
+numbering: true
+---
+# Chapter I
+
+## Section A
+
+## Section B
+
+# Chapter II
+```
