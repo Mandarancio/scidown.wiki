@@ -90,4 +90,6 @@ Example code:
 \vec{x} = \sum_{i=1}^{N} 2^{-n}
 @/
 ```
+HTML rendered:
 
+![](https://github.com/mandarancio/scidown/blob/master/doc/ex_floating_eq.png)
