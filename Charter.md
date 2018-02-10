@@ -13,5 +13,5 @@ plot:
 ```
 ~~~
 
-This is a simple plot generated with charter:
+This is a simple plot generated with charter (not from the code above):
 ![](https://raw.githubusercontent.com/Mandarancio/charter/master/gallery/ex2.svg?sanitize=true)
