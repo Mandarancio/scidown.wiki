@@ -32,6 +32,7 @@ Example code:
 ```
 
 HTML rendered:
+
 ![](https://github.com/mandarancio/scidown/blob/master/doc/ex_floating_fig.png)
 
 ## Table
@@ -51,4 +52,5 @@ Example code
 ```
 
 HTML rendered:
+
 ![](https://github.com/mandarancio/scidown/blob/master/doc/ex_floating_table.png)
