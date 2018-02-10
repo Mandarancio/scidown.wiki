@@ -15,6 +15,8 @@ The available keywords are the following:
 
 ## Example
 
+This is a typical YAML header:
+
 ```markdown
 ---
 title: Title
@@ -32,3 +34,7 @@ numbering: true
 
 # Chapter II
 ```
+
+And this is the rendered result:
+
+![Header rendered](doc/ex_yaml_header.png)
