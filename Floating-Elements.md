@@ -77,3 +77,17 @@ int main(int argc, char** argv)
 HTML rendered:
 
 ![](https://github.com/mandarancio/scidown/blob/master/doc/ex_floating_listing.png)
+
+## Eqaution
+
+It's possible to add numbered equation that will be rendered using javascript library such as [katex](https://github.com/Khan/KaTeX) or as [mathjax](https://www.mathjax.org/). The `scidown` binary inject `katex` library to the html outputm, but when used as library is up to you what to inject.
+
+The equation however **do not** support captioning, the syntax is the following: `@equation` or `@equation(id)`.
+
+Example code:
+```markdown
+@equation
+\vec{x} = \sum_{i=1}^{N} 2^{-n}
+@/
+```
+
