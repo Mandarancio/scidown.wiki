@@ -30,4 +30,4 @@ Example code:
 ```
 
 Rendered:
-![](doc/ex_floating_fig.png)
+![](https://github.com/mandarancio/scidown/blob/master/doc/ex_floating_fig.png)
