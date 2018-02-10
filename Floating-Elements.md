@@ -3,8 +3,8 @@
 *SciDown* support a variety of floating elements:
  
  * Figure
- * Listing
  * Table
+ * Listing
  * Equation
 
 Inside of the floating elements the user can insert any standard markdown code inside the floating sections.  It is also possible to give an id to the floating sections to then reference to them. Moreover some of the floating blocks support as well captioning. 
@@ -37,9 +37,9 @@ HTML rendered:
 
 ## Table
 
-The table floating block has the same property of the figure. To open the table floating section the syntax is simple: `@table`.
+The table floating block has the same property of the figure. To open the table floating section the syntax is simple: `@table` or `@table(id)`.
 
-Example code
+Example code:
 ```markdown
 @table
 |Col. 1|Col. 2|Col. 3|
@@ -54,3 +54,21 @@ Example code
 HTML rendered:
 
 ![](https://github.com/mandarancio/scidown/blob/master/doc/ex_floating_table.png)
+
+## Listing
+
+Listing works as the previous two, the syntax is `@listing` or `@listing(id)`.
+
+Example code:
+```listing
+@table
+```c
+int main(int argc, char** argv)
+{
+  printf("hello world\n");
+  return 0;
+}
+```
+@caption(Some lines of code)
+@/  
+```
