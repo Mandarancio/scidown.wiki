@@ -60,8 +60,8 @@ HTML rendered:
 Listing works as the previous two, the syntax is `@listing` or `@listing(id)`.
 
 Example code:
-```listing
-@table
+~~~markdown
+@listing
 ```c
 int main(int argc, char** argv)
 {
@@ -71,4 +71,4 @@ int main(int argc, char** argv)
 ```
 @caption(Some lines of code)
 @/  
-```
+~~~
