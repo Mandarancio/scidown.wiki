@@ -72,3 +72,8 @@ int main(int argc, char** argv)
 @caption(Some lines of code)
 @/  
 ~~~
+
+
+HTML rendered:
+
+![](https://github.com/mandarancio/scidown/blob/master/doc/ex_floating_listing.png)
