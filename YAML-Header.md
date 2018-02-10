@@ -37,4 +37,4 @@ numbering: true
 
 And this is the rendered result:
 
-![Header rendered](https://github.com/mandarancio/scidownblob/master/doc/ex_yaml_header.png)
+![Header rendered](https://github.com/mandarancio/scidown/blob/master/doc/ex_yaml_header.png)
