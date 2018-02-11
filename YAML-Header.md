@@ -1,4 +1,3 @@
-# YAML Header
 
 *SciDown* support a `YAML` header to configure the parsing and as well to add information about the document such as the title, the authors and more. 
 
