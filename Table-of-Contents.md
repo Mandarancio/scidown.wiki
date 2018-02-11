@@ -1,5 +1,3 @@
-# Table of Contents
-
 Is possible to add a simple table of contents by using the command `@toc`.
 
 Example code:
