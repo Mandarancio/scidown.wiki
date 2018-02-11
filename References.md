@@ -1,4 +1,3 @@
-# References
 
 It possible to reference figures, tables, listings and equation by theirs id simply by using the following syntax: `(#id)`.
 
