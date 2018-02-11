@@ -10,3 +10,5 @@ The documentation is divided as following:
  * [Table of Contents](Table-of-Contents)
  * [External Files](External-Files)
  * [Charter](Charter)
+
+Additionally few information on styling is reported in the [CSS Styles](CSS-Styles) page.
