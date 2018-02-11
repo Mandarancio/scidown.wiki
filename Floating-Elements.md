@@ -1,5 +1,3 @@
-# Floating Elements
-
 *SciDown* support a variety of floating elements:
  
  * Figure
