@@ -1,5 +1,3 @@
-# External Files
-
 *SciDown* give you the possibility to split your document in multiple files and import them when needed, you can import your files wherever you want (e.g. you can import inside a floating element), however (logically) only the root YAML header will be parsed as header.
 
 There are **two commands** to include external files: `@include(path)` and `@bib(path)`.
