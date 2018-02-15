@@ -6,7 +6,7 @@ The available keywords are the following:
 | Keyword | Function |
 |:--------|:---------|
 |`title`  |Title of the document| 
-|`authors`|Author or authors of the document|
+|`author`|Add an author to  the document (possible multiple authors) |
 |`affiliation`|Authors affiliation| 
 |`keywords`|Keywords of the document|
 |`style`|css to use|
@@ -19,7 +19,7 @@ This is a typical YAML header:
 ```markdown
 ---
 title: Title
-authors: Name Lastname
+author: Name Lastname
 affiliation: Institute
 keywords: word1, word2, word3
 style: scidown_report.css
