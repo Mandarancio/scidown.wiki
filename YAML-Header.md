@@ -11,6 +11,9 @@ The available keywords are the following:
 |`keywords`|Keywords of the document|
 |`style`|css to use|
 |`numbering`|enable or disable the sections numbering (`true` or `false`).|
+|`font-size`|font size  (for `LaTeX` only, `int`) |
+|`class`| document class (for `LaTeX` only)|
+|`paper`| paper size (for `LaTeX` only)|
 
 ## Example
 
