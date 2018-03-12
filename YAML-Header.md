@@ -12,8 +12,8 @@ The available keywords are the following:
 |`style`|css to use|
 |`numbering`|enable or disable the sections numbering (`true` or `false`).|
 |`font-size`|font size  (for `LaTeX` only, `int`) |
-|`class`| document class (for `LaTeX` only)|
-|`paper`| paper size (for `LaTeX` only)|
+|`class`| document class (for `LaTeX` only, `beamer` class also HTML  )|
+|`paper`| paper size (`A0-A6`, `B0-B6`, `C0-C6`, `b0j-b6j`, `letter, executive, legal`) (for `LaTeX` and `marker` pdf export only)|
 
 ## Example
 
