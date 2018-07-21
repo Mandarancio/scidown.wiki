@@ -78,7 +78,7 @@ HTML rendered:
 
 ## Equation
 
-It's possible to add numbered equation that will be rendered using javascript library such as [katex](https://github.com/Khan/KaTeX) or as [mathjax](https://www.mathjax.org/). The `scidown` binary inject `katex` library to the html outputm, but when used as library is up to you what to inject.
+It's possible to add numbered equation that will be rendered using javascript library such as [katex](https://github.com/Khan/KaTeX) or as [mathjax](https://www.mathjax.org/). The `scidown` binary inject `katex` library to the html output, but when used as library is up to you what to inject.
 
 The equation however **do not** support captioning, the syntax is the following: `@equation` or `@equation(id)`.
 
