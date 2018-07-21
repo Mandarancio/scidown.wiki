@@ -76,7 +76,7 @@ HTML rendered:
 
 ![](https://github.com/mandarancio/scidown/blob/master/doc/ex_floating_listing.png)
 
-## Eqaution
+## Equation
 
 It's possible to add numbered equation that will be rendered using javascript library such as [katex](https://github.com/Khan/KaTeX) or as [mathjax](https://www.mathjax.org/). The `scidown` binary inject `katex` library to the html outputm, but when used as library is up to you what to inject.
 
